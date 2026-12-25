@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+title: "25-softmax-stability"
+type: software
+version: 0.1.0
+date-released: 2026-12-25
+license: MIT
+message: "Experimental software. Review attribution and authorship before formal citation."
+abstract: "Compute stable softmax probabilities using max subtraction."
