@@ -2,7 +2,7 @@
 
 Compute stable softmax probabilities using max subtraction.
 
-Category: AI. Experimental educational software; AI assistance was used.
+Category: AI. 
 
 ## Run
 
