@@ -2,8 +2,6 @@
 
 Compute stable softmax probabilities using max subtraction.
 
-Category: AI. 
-
 ## Run
 
 `python -m unittest discover -s tests -v`
